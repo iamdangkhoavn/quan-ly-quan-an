@@ -1,3 +1,4 @@
+"""Hệ thống quản lý quán ăn Việt Nam (Streamlit + SQLite).
 
 chạy:  python -m streamlit run app.py
 """
