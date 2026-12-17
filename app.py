@@ -1,6 +1,5 @@
-"""Hệ thống quản lý quán ăn Việt Nam (Streamlit + SQLite).
 
-Chạy:  python -m streamlit run app.py
+chạy:  python -m streamlit run app.py
 """
 import sqlite3
 from contextlib import closing
